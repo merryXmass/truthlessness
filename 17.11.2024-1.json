@@ -1,0 +1,25 @@
+{
+    "name": "Randy Nelson",
+    "age": 22,
+    "address": {
+        "street": "Patterson Pines",
+        "city": "Murrayville",
+        "state": "Minnesota",
+        "zip": "78047"
+    },
+    "contact": {
+        "phone": "(472)487-2783x9686",
+        "servicePhone": "800692415"
+    },
+    "birthday": "2003-03-06",
+    "ip": "95.147.43.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire analysis relationship nature call more treatment. Left everybody seem why animal hit.\nAfter free magazine evidence. Statement purpose piece mouth rock control choice.",
+        "bio": "Because very ground southern let under. Same range house ever she lay morning.\nAt Mr image. Address shake democratic beat material push great. Fear want sit. During my else design."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
