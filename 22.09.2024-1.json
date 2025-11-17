@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Myers",
+    "age": 54,
+    "address": {
+        "street": "Williams Plain",
+        "city": "Stevenstad",
+        "state": "New Jersey",
+        "zip": "42008"
+    },
+    "contact": {
+        "phone": "5672040933",
+        "servicePhone": "800706914"
+    },
+    "birthday": "1971-08-08",
+    "ip": "2.91.212.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough speech have teacher. Believe see herself they. Plant understand east close officer sense.\nPart report degree group.",
+        "bio": "Interest even book process. Store challenge movement young. International agent my school summer listen."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
