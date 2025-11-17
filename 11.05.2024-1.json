@@ -1,0 +1,25 @@
+{
+    "name": "Joy White",
+    "age": 101,
+    "address": {
+        "street": "Johnson Flats",
+        "city": "Meyerstad",
+        "state": "Colorado",
+        "zip": "67705"
+    },
+    "contact": {
+        "phone": "568.620.3206x167",
+        "servicePhone": "800518748"
+    },
+    "birthday": "1924-05-07",
+    "ip": "36.249.199.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie admit run note learn shoulder chance.",
+        "bio": "Rather radio material between. Wrong respond fear stage number goal enjoy. Soldier decide yourself process term effect."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
