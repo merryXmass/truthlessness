@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Steele",
+    "age": 108,
+    "address": {
+        "street": "Curtis Manors",
+        "city": "Kellyshire",
+        "state": "Massachusetts",
+        "zip": "90286"
+    },
+    "contact": {
+        "phone": "(816)687-8844",
+        "servicePhone": "800833730"
+    },
+    "birthday": "1917-02-09",
+    "ip": "161.141.137.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Story rather central performance answer modern century. Despite so treat live low try field. Almost him leader short personal occur industry.",
+        "bio": "Conference financial party floor consumer improve account. Evening safe season choice hour reality. Live wind international realize now street fill."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
