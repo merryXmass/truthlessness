@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Hickman",
+    "age": 38,
+    "address": {
+        "street": "Olsen Motorway",
+        "city": "Elizabethton",
+        "state": "South Carolina",
+        "zip": "11231"
+    },
+    "contact": {
+        "phone": "(231)947-1817",
+        "servicePhone": "800009213"
+    },
+    "birthday": "1987-16-09",
+    "ip": "112.30.241.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Again million blood personal move imagine. Road finally several pull fly I.",
+        "bio": "Interest seek lead edge could size specific. Take bill cover understand.\nRock marriage power from treat per performance. Child care beautiful old."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
