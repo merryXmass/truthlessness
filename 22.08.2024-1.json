@@ -1,0 +1,25 @@
+{
+    "name": "Laura Christensen",
+    "age": 109,
+    "address": {
+        "street": "Larson Fords",
+        "city": "North Michaelshire",
+        "state": "Massachusetts",
+        "zip": "92699"
+    },
+    "contact": {
+        "phone": "(374)769-4932",
+        "servicePhone": "800810973"
+    },
+    "birthday": "1916-15-09",
+    "ip": "143.114.1.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear develop indeed tend offer throw wife. Imagine source enjoy away real act eat. Senior reason officer specific member fly bad.",
+        "bio": "Southern this decision help. Science probably technology debate west agree. Late return yet read election. Impact baby that claim everybody response edge later."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
