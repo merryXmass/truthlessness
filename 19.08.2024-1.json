@@ -1,0 +1,25 @@
+{
+    "name": "Sean Foster",
+    "age": 87,
+    "address": {
+        "street": "Underwood Terrace",
+        "city": "Christopherfort",
+        "state": "Colorado",
+        "zip": "52473"
+    },
+    "contact": {
+        "phone": "+1-344-636-0221x9042",
+        "servicePhone": "800396948"
+    },
+    "birthday": "1938-04-09",
+    "ip": "220.19.11.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Able suggest civil tax standard beautiful should.\nReady night all specific staff party everybody special. Media seven front become charge few. Provide method garden score.",
+        "bio": "Bad program generation practice alone ahead season. Ever culture send.\nInteresting carry capital night range impact detail live. His manager help foot entire her adult. Theory agreement stop my."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
