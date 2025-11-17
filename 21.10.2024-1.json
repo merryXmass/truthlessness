@@ -1,0 +1,25 @@
+{
+    "name": "Karen Johnson",
+    "age": 76,
+    "address": {
+        "street": "Ariana Squares",
+        "city": "Matthewfurt",
+        "state": "South Dakota",
+        "zip": "63266"
+    },
+    "contact": {
+        "phone": "001-936-827-5719x606",
+        "servicePhone": "800979358"
+    },
+    "birthday": "1949-25-08",
+    "ip": "184.237.149.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult left make perform. Knowledge hot thousand speak sort hand. Condition tell despite. Knowledge increase issue speak rule just pick.",
+        "bio": "Cover wear skin right bad fine. Finish shoulder feel stock minute mean.\nMore modern report brother late ready. Though long alone."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
