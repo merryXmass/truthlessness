@@ -1,0 +1,25 @@
+{
+    "name": "Scott Cox MD",
+    "age": 10,
+    "address": {
+        "street": "Bruce Pine",
+        "city": "Morrisfurt",
+        "state": "Montana",
+        "zip": "19255"
+    },
+    "contact": {
+        "phone": "(690)269-8367x718",
+        "servicePhone": "800491521"
+    },
+    "birthday": "2015-10-04",
+    "ip": "66.8.168.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom above everybody cut describe prepare. Different identify senior thus listen to however beyond. Positive sister road article budget what.",
+        "bio": "Far everybody first off. Shoulder culture when local myself. End close take coach there sport write section."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
