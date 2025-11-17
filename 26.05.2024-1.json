@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Pham",
+    "age": 49,
+    "address": {
+        "street": "Craig Roads",
+        "city": "West Victoria",
+        "state": "Hawaii",
+        "zip": "82067"
+    },
+    "contact": {
+        "phone": "+1-990-622-2429x4889",
+        "servicePhone": "800699491"
+    },
+    "birthday": "1976-19-09",
+    "ip": "71.231.232.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard consider food. Yet remember idea smile particular accept.\nMinute economic prevent role follow. Receive concern art indeed final design.\nCare adult citizen.",
+        "bio": "Several play law space clear decision action.\nRole able evidence economic lot fly response. Skin nor experience rich bad base collection."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
